@@ -267,6 +267,7 @@ AR = {
         ('<h2 class="rv">Recent results.</h2>', '<h2 class="rv">نتائج حديثة.</h2>'),
         ('<div class="fig">$2,000,000</div>', '<div class="fig"><bdi dir="ltr">$2,000,000</bdi></div>'),
         ('>Car crash case &middot; 2026<', '>قضية حادث سيارة &middot; 2026<'),
+        ('<div class="fig">$380,000</div>', '<div class="fig"><bdi dir="ltr">$380,000</bdi></div>'),
         ('<div class="fig">$230,000</div>', '<div class="fig"><bdi dir="ltr">$230,000</bdi></div>'),
         ('<div class="kind" style="margin:0">Auto accident settlement</div>', '<div class="kind" style="margin:0">تسوية حادث سيارة</div>'),
         ('Past results do not guarantee a similar outcome in any future matter. Every case is different.',
